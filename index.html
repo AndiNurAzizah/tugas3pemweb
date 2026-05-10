@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Design Agency</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      color: #111;
+    }
+
+    .container {
+      width: 90%;
+      margin: auto;
+      padding: 40px 0;
+    }
+
+    .logo {
+      color: orange;
+      font-weight: bold;
+      font-size: 28px;
+    }
+
+    .hero {
+      margin-top: 40px;
+      margin-bottom: 50px;
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      line-height: 1.2;
+      margin: 0;
+      font-weight: bold;
+    }
+
+    .hero .highlight {
+      color: #2d2f8f;
+    }
+
+    .content {
+      display: flex;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      display: flex;
+      gap: 20px;
+      flex: 1;
+      min-width: 300px;
+      align-items: flex-start;
+    }
+
+    .card img {
+      width: 200px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .card h3 {
+      margin: 0 0 10px;
+    }
+
+    .card p {
+      margin: 0;
+      color: #555;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .footer {
+      text-align: right;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #2d2f8f;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 40px;
+      }
+
+      .content {
+        flex-direction: column;
+      }
+
+      .card {
+        flex-direction: column;
+      }
+
+      .card img {
+        width: 100%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="logo">dev.com</div>
+
+    <div class="hero">
+      <h1>
+        We are a <span class="highlight">Creative</span><br>
+        Design Agency
+      </h1>
+    </div>
+
+    <div class="content">
+
+      <div class="card">
+        <img src="assets/gunung.jpg" alt="gunung83 Image">
+        <div>
+          <h3>gunung</h3>
+          <p>
+            Hills and mountains are lit by golden sunlight under a clear blue sky. 
+            The warm light creates a calm and peaceful atmosphere.
+          </p>
+        </div>
+      </div>
+
+      <!-- Construction -->
+      <div class="card">
+        <img src="assets/air terjun.jpg" alt="air terjun Image">
+        <div>
+          <h3>air terjun</h3>
+          <p>
+            A waterfall flows over rocks in a lush green forest. 
+            The fresh water and greenery create a cool and refreshing atmosphere.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      Create. Develop. Design.
+    </div>
+
+  </div>
+
+</body>
+</html>
